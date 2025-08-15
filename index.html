@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    label { display: block; margin-top: 10px; }
+    input, button { padding: 8px; width: 250px; }
+    .error { color: red; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Registration Form</h1>
+  <form id="regForm">
+    <label>Name: <input type="text" id="name" required></label>
+    <label>Email: <input type="email" id="email" required></label>
+    <label>Date of Birth: <input type="date" id="dob" required></label>
+    <div id="dobError" class="error"></div>
+    <button type="submit">Register</button>
+  </form>
+
+  <!-- Link to external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
